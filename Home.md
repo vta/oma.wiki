@@ -4,7 +4,8 @@ Before either windows project will run in your IDE, the working directory must b
 
 
 ## In Intellij:
-Go to "Run">"Edit Configurations..." and modify the "Working Directory" field to be ~/oma/windows/<project name>
+Go to "Run">"Edit Configurations..." and modify the "Working Directory" field to be 
+    ~/oma/windows/<project name>
 
 ## In Eclipse:
 Go to "Run">"Run Configurations..." and choose the path to the class in the "Main Class" button.
