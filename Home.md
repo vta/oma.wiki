@@ -1,4 +1,4 @@
-# Initial setup required to run project in IDE:
+# Initial setup required to run project in IDE
 
 Before either windows project will run in your IDE, the working directory must be changed, in order to allow access to asset folders within the project.
 
